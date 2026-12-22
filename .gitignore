@@ -42,3 +42,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Configuración local de Claude Code (permisos de este PC): no se versiona
+.claude/settings.local.json
